@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +10,8 @@
 <meta name="robots" content="index, follow">
 
 <!-- hreflang: bilingual page -->
-<link rel="alternate" hreflang="pt" href="https://www.retirarsi.com/bussola-interna.html">
-<link rel="alternate" hreflang="en" href="https://www.retirarsi.com/bussola-interna.html#en">
+<link rel="alternate" hreflang="pt" href="https://www.retirarsi.com/bussola-interna.html#pt">
+<link rel="alternate" hreflang="en" href="https://www.retirarsi.com/bussola-interna.html">
 <link rel="alternate" hreflang="x-default" href="https://www.retirarsi.com/bussola-interna.html">
 
 <link rel="canonical" href="https://www.retirarsi.com/bussola-interna.html">
@@ -383,7 +383,7 @@ body{font-size:16px}
 }
 </style>
 </head>
-<body data-lang="pt">
+<body data-lang="en">
 
 <nav id="nav">
   <a href="index.html" class="logo">Retirarsi</a>
@@ -396,8 +396,8 @@ body{font-size:16px}
   </ul>
   <div class="nav-right">
     <div class="lang-switch" role="group" aria-label="Idioma / Language">
-      <button type="button" data-set="pt" aria-pressed="true">PT</button>
-      <button type="button" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" data-set="pt" aria-pressed="false">PT</button>
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
     </div>
     <a href="#inscricao" class="nav-cta"><span lang="pt">Lista de espera</span><span lang="en">Waitlist</span></a>
   </div>
@@ -641,7 +641,7 @@ body{font-size:16px}
     <input type="hidden" name="_next" value="https://www.retirarsi.com/obrigada.html">
     <input type="hidden" name="_template" value="table">
     <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="idioma" id="f-idioma" value="pt">
+    <input type="hidden" name="idioma" id="f-idioma" value="en">
     <p class="hp"><label>Não preencher <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></p>
 
     <div class="f-row">
@@ -699,6 +699,7 @@ body{font-size:16px}
   btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
   var saved=null;try{saved=localStorage.getItem('bi-lang')}catch(e){}
   if(location.hash==='#en')saved='en';
+  if(location.hash==='#pt')saved='pt';
   if(saved)setLang(saved);
 
   var needle=document.getElementById('needle');
